@@ -54,7 +54,7 @@ const metrics = [
   { value: 4, suffix: "+", label: "Years at Tesla" },
   { value: 3, suffix: "", label: "Role Progressions" },
   { value: 4, suffix: "", label: "Live Products" },
-  { value: 4, suffix: "", label: "Platform Areas" },
+  { value: 3, suffix: "", label: "Markets: US, UK, DE" },
 ];
 
 export default function Experience() {
@@ -215,11 +215,14 @@ export default function Experience() {
                         <ul className="space-y-2.5 border-t border-border px-6 pb-6 pt-4 md:px-8 md:pb-8">
                           {role.highlights.map((highlight) => (
                             <li
-                              key={highlight}
+                              key={highlight.lead}
                               className="flex gap-3 text-sm leading-relaxed text-foreground-muted"
                             >
                               <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent" />
-                              {highlight}
+                              <span>
+                                <span className="font-medium text-foreground">{highlight.lead}.</span>{" "}
+                                {highlight.detail}
+                              </span>
                             </li>
                           ))}
                         </ul>

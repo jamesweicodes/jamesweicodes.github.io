@@ -33,30 +33,66 @@ export const navLinks = [
 
 const teslaRoles = [
   {
-    title: "Program Manager – Financial Services Platforms",
+    title: "Program Manager, Financial Services Platforms",
     period: "2023 – Present",
     highlights: [
-      "Owned the collections work-management platform that replaced spreadsheet execution with a system of record for captive portfolio operations.",
-      "Partnered with data science on behavioral analytics and applied the findings to accounts-receivable strategy for the captive customer portfolio.",
-      "Built centralized operational reporting so portfolio, collections, and payment performance no longer depended on manual pulls.",
-      "Shipped customer-facing payment features with Software Engineering, Data, and Operations.",
-      "Turned leasing, collections, and financial-platform regulation into scoped execution plans engineering could build.",
+      {
+        lead: "Global receivables",
+        detail:
+          "Deliver accounts-receivable and collections platform work across North America and EMEA — the US, the UK, and Germany — with Engineering, Legal, Finance, and Collections.",
+      },
+      {
+        lead: "Predictive models",
+        detail:
+          "Sequence model initiatives with engineering leads and data scientists. That work contributed to improved accounts-receivable outcomes.",
+      },
+      {
+        lead: "Work system",
+        detail:
+          "Replace fragmented manual coordination with a centralized work-management platform so technical stakeholders share one view of the work.",
+      },
+      {
+        lead: "Launch system",
+        detail:
+          "Stand up repeatable launch processes and operating frameworks, and take program health, risks, decisions, and tradeoffs to executives.",
+      },
+      {
+        lead: "Requirements",
+        detail:
+          "Turn operational and compliance needs into technical plans, trading scope, speed, and delivery risk.",
+      },
+      {
+        lead: "Platform delivery",
+        detail:
+          "Lead financial platform, data, and automation programs across Software Engineering, Data Science, Product, and Operations.",
+      },
     ],
   },
   {
-    title: "Associate Program Manager",
+    title: "Associate Program Manager, Financial Services Operations",
     period: "2022 – 2023",
     highlights: [
-      "Ran leasing and collections programs with milestone and dependency tracking across engineering, analytics, and operations.",
-      "Translated regulatory and analytical requirements into structured execution plans for engineering.",
+      {
+        lead: "Parallel programs",
+        detail:
+          "Ran programs with internal and external dependencies through scaling phases, coordinating Engineering, Operations, and leadership.",
+      },
+      {
+        lead: "Predictability",
+        detail:
+          "Clarified end-to-end workflows and set prioritization cadences between technical teams and business stakeholders.",
+      },
     ],
   },
   {
-    title: "Business Analyst",
+    title: "Business Analyst, Financial Services & Leasing",
     period: "2021 – 2022",
     highlights: [
-      "Supported the scale-up of leasing and collections from a thin operating model into a data-driven organization.",
-      "Mapped workflow gaps and partnered with engineering to replace manual steps with automation.",
+      {
+        lead: "Operating scale",
+        detail:
+          "Helped move leasing operations from limited structure toward a data-driven organization, automating manual processes with Operations, Program Management, and Engineering.",
+      },
     ],
   },
 ] as const;
@@ -68,8 +104,10 @@ export const experienceContent = {
 } as const;
 
 export const pmResume = {
-  name: siteConfig.name,
-  target: "Product Manager — platform, fintech, and AI products",
+  name: "James Wei",
+  headline: "Technical Product & Program Leader",
+  focus: "Financial platforms · Data · Automation",
+  proof: "B.S. Computer Science & Engineering · Tesla Financial Services · US, UK, Germany",
   location: siteConfig.location,
   email: siteConfig.email,
   phone: "(408) 802-2915",
@@ -78,33 +116,30 @@ export const pmResume = {
   site: "https://jameswei.me",
   siteLabel: "jameswei.me",
   summary:
-    "Computer science graduate and Tesla Financial Services operator, promoted from business analyst to associate program manager to program manager. Owns internal products for collections, payments, compliance, and operational reporting, and ships 0-to-1 AI products outside the day job. Seeking a product manager role on a platform, fintech, or AI product.",
+    "Technical product and program leader with a computer science degree. At Tesla Financial Services, leads platform, data, and automation from ambiguous receivables and compliance problems through launch — across Engineering, Product, Data Science, Finance, Legal, and Operations. Builds in Python, SQL, APIs, and LLM workflows.",
   company: experienceContent.company,
-  division: experienceContent.division,
   roles: teslaRoles,
   products: [
     {
       name: "VenueSpace",
       detail:
-        "Defined and shipped an hourly event-space marketplace: intent-driven discovery, request-to-book, owner approval, and messaging.",
+        "Hourly event-space marketplace: intent-driven discovery, request-to-book, owner approval, and messaging.",
       href: "/venuespace/",
     },
     {
       name: "AI Property Intelligence",
       detail:
-        "Address in, underwriting out — valuation, rent, risk, geography, and an investor report from public data.",
+        "Address to underwriting — valuation, rent, risk, geography, and an investor report. Next.js, FastAPI, public data.",
       href: "/property-intelligence/",
     },
     {
       name: "Venture Studio",
-      detail:
-        "Turns a raw product idea into a validation brief, MVP scope, AI workflow, and launch plan.",
+      detail: "Raw idea to a validation brief, MVP scope, and launch plan.",
       href: "/venture-studio/",
     },
     {
-      name: "Real Estate Script Generator",
-      detail:
-        "Live Gemini tool that writes listing copy and social posts for real estate operators.",
+      name: "Script Generator",
+      detail: "Gemini and n8n workflow that turns a listing into copy and social posts.",
       href: "/lab/script-generator/",
     },
   ],
@@ -112,20 +147,22 @@ export const pmResume = {
     {
       label: "Product",
       items:
-        "Problem framing, requirements, roadmap execution, stakeholder alignment, compliance-to-spec, prioritization",
+        "Roadmap execution, launch readiness, requirements translation, prioritization, dependency & risk, executive communication",
     },
     {
       label: "Domain",
       items:
-        "Fintech platforms, payments, collections, accounts receivable, leasing, captive portfolios",
+        "Financial platforms, accounts receivable, collections, leasing, compliance, US / UK / Germany",
     },
     {
       label: "Technical",
-      items: "Python, SQL, Next.js, FastAPI, Gemini API, n8n, operational dashboards",
+      items:
+        "Python, SQL, API integration, system architecture, Next.js, FastAPI, Gemini API, n8n, executive dashboards, Asana",
     },
   ],
-  education: "B.S. Computer Science & Engineering — UC Merced",
-  certifications: "Google Project Management Certificate · LSU Project Management",
+  education: "University of California, Merced — B.S. Computer Science & Engineering, 2017–2021",
+  certifications:
+    "Google Project Management Professional Certificate · LSU Project Management Certificate, Estimation & Cost Benefit Analysis",
 } as const;
 
 export const projectsContent = [
@@ -239,8 +276,9 @@ export const techStack = [
 ] as const;
 
 export const contactContent = {
-  education: "B.S. Computer Science & Engineering — UC Merced",
-  certifications: "Google Project Management Certificate · LSU Project Management",
+  education: "B.S. Computer Science & Engineering — UC Merced, 2017–2021",
+  certifications:
+    "Google Project Management Professional Certificate · LSU Project Management Certificate, Estimation & Cost Benefit Analysis",
   offScreen:
     "Off-Screen: Value-targeted crypto strategy, dialing in home espresso, multi-day trekking (Yosemite/Lassen), & NFL.",
 } as const;
