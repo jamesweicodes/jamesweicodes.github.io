@@ -26,41 +26,106 @@ export const heroContent = {
 export const navLinks = [
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
+  { label: "Resume", href: "/resume" },
   { label: "Media", href: "#media" },
   { label: "Contact", href: "#contact" },
+] as const;
+
+const teslaRoles = [
+  {
+    title: "Program Manager – Financial Services Platforms",
+    period: "2023 – Present",
+    highlights: [
+      "Owned the collections work-management platform that replaced spreadsheet execution with a system of record for captive portfolio operations.",
+      "Partnered with data science on behavioral analytics and applied the findings to accounts-receivable strategy for the captive customer portfolio.",
+      "Built centralized operational reporting so portfolio, collections, and payment performance no longer depended on manual pulls.",
+      "Shipped customer-facing payment features with Software Engineering, Data, and Operations.",
+      "Turned leasing, collections, and financial-platform regulation into scoped execution plans engineering could build.",
+    ],
+  },
+  {
+    title: "Associate Program Manager",
+    period: "2022 – 2023",
+    highlights: [
+      "Ran leasing and collections programs with milestone and dependency tracking across engineering, analytics, and operations.",
+      "Translated regulatory and analytical requirements into structured execution plans for engineering.",
+    ],
+  },
+  {
+    title: "Business Analyst",
+    period: "2021 – 2022",
+    highlights: [
+      "Supported the scale-up of leasing and collections from a thin operating model into a data-driven organization.",
+      "Mapped workflow gaps and partnered with engineering to replace manual steps with automation.",
+    ],
+  },
 ] as const;
 
 export const experienceContent = {
   company: "Tesla, Inc.",
   division: "Financial Services",
-  roles: [
+  roles: teslaRoles,
+} as const;
+
+export const pmResume = {
+  name: siteConfig.name,
+  target: "Product Manager — platform, fintech, and AI products",
+  location: siteConfig.location,
+  email: siteConfig.email,
+  phone: "(408) 802-2915",
+  linkedin: siteConfig.links.linkedin,
+  linkedinLabel: "linkedin.com/in/jamesweicodes",
+  site: "https://jameswei.me",
+  siteLabel: "jameswei.me",
+  summary:
+    "Computer science graduate and Tesla Financial Services operator, promoted from business analyst to associate program manager to program manager. Owns internal products for collections, payments, compliance, and operational reporting, and ships 0-to-1 AI products outside the day job. Seeking a product manager role on a platform, fintech, or AI product.",
+  company: experienceContent.company,
+  division: experienceContent.division,
+  roles: teslaRoles,
+  products: [
     {
-      title: "Program Manager – Financial Services Platforms",
-      period: "2023 – Present",
-      highlights: [
-        "Streamlined Accounts Receivable processes and captive customer portfolio operations at scale.",
-        "Built centralized reporting, compliance workflows, and customer-facing payment features.",
-        "Led collections work management platform replacing spreadsheets with systemized execution.",
-        "Partnered with data science on behavioral analytics driving measurable AR reduction.",
-      ],
+      name: "VenueSpace",
+      detail:
+        "Defined and shipped an hourly event-space marketplace: intent-driven discovery, request-to-book, owner approval, and messaging.",
+      href: "/venuespace/",
     },
     {
-      title: "Associate Program Manager",
-      period: "2022 – 2023",
-      highlights: [
-        "Managed cross-functional leasing and collections initiatives with full dependency tracking.",
-        "Translated regulatory and analytical requirements into structured engineering plans.",
-      ],
+      name: "AI Property Intelligence",
+      detail:
+        "Address in, underwriting out — valuation, rent, risk, geography, and an investor report from public data.",
+      href: "/property-intelligence/",
     },
     {
-      title: "Business Analyst",
-      period: "2021 – 2022",
-      highlights: [
-        "Scaled leasing/collections from minimal structure into a data-driven organization.",
-        "Identified workflow gaps and partnered with engineering on automation.",
-      ],
+      name: "Venture Studio",
+      detail:
+        "Turns a raw product idea into a validation brief, MVP scope, AI workflow, and launch plan.",
+      href: "/venture-studio/",
+    },
+    {
+      name: "Real Estate Script Generator",
+      detail:
+        "Live Gemini tool that writes listing copy and social posts for real estate operators.",
+      href: "/lab/script-generator/",
     },
   ],
+  skills: [
+    {
+      label: "Product",
+      items:
+        "Problem framing, requirements, roadmap execution, stakeholder alignment, compliance-to-spec, prioritization",
+    },
+    {
+      label: "Domain",
+      items:
+        "Fintech platforms, payments, collections, accounts receivable, leasing, captive portfolios",
+    },
+    {
+      label: "Technical",
+      items: "Python, SQL, Next.js, FastAPI, Gemini API, n8n, operational dashboards",
+    },
+  ],
+  education: "B.S. Computer Science & Engineering — UC Merced",
+  certifications: "Google Project Management Certificate · LSU Project Management",
 } as const;
 
 export const projectsContent = [
@@ -175,7 +240,7 @@ export const techStack = [
 
 export const contactContent = {
   education: "B.S. Computer Science & Engineering — UC Merced",
-  certifications: "Google PM & LSU Project Management Certified",
+  certifications: "Google Project Management Certificate · LSU Project Management",
   offScreen:
     "Off-Screen: Value-targeted crypto strategy, dialing in home espresso, multi-day trekking (Yosemite/Lassen), & NFL.",
 } as const;

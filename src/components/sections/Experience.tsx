@@ -53,8 +53,8 @@ const categoryFilters = ["All", "AR Optimization", "Compliance", "Reporting", "P
 const metrics = [
   { value: 4, suffix: "+", label: "Years at Tesla" },
   { value: 3, suffix: "", label: "Role Progressions" },
-  { value: 35, suffix: "%", label: "AR Impact Target", prefix: "~" },
-  { value: 100, suffix: "+", label: "Programs Shipped", prefix: "" },
+  { value: 4, suffix: "", label: "Live Products" },
+  { value: 4, suffix: "", label: "Platform Areas" },
 ];
 
 export default function Experience() {
@@ -100,7 +100,7 @@ export default function Experience() {
               className="glass-panel rounded-2xl p-5 text-center"
             >
               <p className="font-display text-3xl font-bold text-accent md:text-4xl">
-                <Counter value={m.value} suffix={m.suffix} prefix={m.prefix ?? ""} />
+                <Counter value={m.value} suffix={m.suffix} />
               </p>
               <p className="mt-1 text-xs text-foreground-subtle">{m.label}</p>
             </motion.div>

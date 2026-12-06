@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown, Download, MapPin, Play } from "lucide-react";
+import { ArrowDown, FileText, MapPin, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import OrbitIcons from "@/components/cinematic/orbit-icons";
 import Typewriter from "@/components/cinematic/typewriter";
@@ -112,13 +112,9 @@ export default function Hero() {
               </a>
             </Button>
             <Button variant="magnetic" size="lg" asChild>
-              <a
-                href="https://www.linkedin.com/in/jamesweicodes/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <Download className="h-4 w-4" />
-                Connect on LinkedIn
+              <a href="/resume">
+                <FileText className="h-4 w-4" />
+                PM Resume
               </a>
             </Button>
           </motion.div>
