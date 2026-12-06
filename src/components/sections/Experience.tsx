@@ -53,8 +53,8 @@ const categoryFilters = ["All", "AR Optimization", "Compliance", "Reporting", "P
 const metrics = [
   { value: 4, suffix: "+", label: "Years at Tesla" },
   { value: 3, suffix: "", label: "Role Progressions" },
-  { value: 35, suffix: "%", label: "AR Impact Target", prefix: "~" },
-  { value: 100, suffix: "+", label: "Programs Shipped", prefix: "" },
+  { value: 4, suffix: "", label: "Live Products" },
+  { value: 3, suffix: "", label: "Markets: US, UK, DE" },
 ];
 
 export default function Experience() {
@@ -100,7 +100,7 @@ export default function Experience() {
               className="glass-panel rounded-2xl p-5 text-center"
             >
               <p className="font-display text-3xl font-bold text-accent md:text-4xl">
-                <Counter value={m.value} suffix={m.suffix} prefix={m.prefix ?? ""} />
+                <Counter value={m.value} suffix={m.suffix} />
               </p>
               <p className="mt-1 text-xs text-foreground-subtle">{m.label}</p>
             </motion.div>
@@ -215,11 +215,14 @@ export default function Experience() {
                         <ul className="space-y-2.5 border-t border-border px-6 pb-6 pt-4 md:px-8 md:pb-8">
                           {role.highlights.map((highlight) => (
                             <li
-                              key={highlight}
+                              key={highlight.lead}
                               className="flex gap-3 text-sm leading-relaxed text-foreground-muted"
                             >
                               <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent" />
-                              {highlight}
+                              <span>
+                                <span className="font-medium text-foreground">{highlight.lead}.</span>{" "}
+                                {highlight.detail}
+                              </span>
                             </li>
                           ))}
                         </ul>

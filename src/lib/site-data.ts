@@ -30,37 +30,76 @@ export const navLinks = [
   { label: "Contact", href: "#contact" },
 ] as const;
 
+const teslaRoles = [
+  {
+    title: "Program Manager, Financial Services Platforms",
+    period: "2023 – Present",
+    highlights: [
+      {
+        lead: "Global receivables",
+        detail:
+          "Deliver accounts-receivable and collections platform work across North America and EMEA — the US, the UK, and Germany — with Engineering, Legal, Finance, and Collections.",
+      },
+      {
+        lead: "Predictive models",
+        detail:
+          "Sequence model initiatives with engineering leads and data scientists. That work contributed to improved accounts-receivable outcomes.",
+      },
+      {
+        lead: "Work system",
+        detail:
+          "Replace fragmented manual coordination with a centralized work-management platform so technical stakeholders share one view of the work.",
+      },
+      {
+        lead: "Launch system",
+        detail:
+          "Stand up repeatable launch processes and operating frameworks, and take program health, risks, decisions, and tradeoffs to executives.",
+      },
+      {
+        lead: "Requirements",
+        detail:
+          "Turn operational and compliance needs into technical plans, trading scope, speed, and delivery risk.",
+      },
+      {
+        lead: "Platform delivery",
+        detail:
+          "Lead financial platform, data, and automation programs across Software Engineering, Data Science, Product, and Operations.",
+      },
+    ],
+  },
+  {
+    title: "Associate Program Manager, Financial Services Operations",
+    period: "2022 – 2023",
+    highlights: [
+      {
+        lead: "Parallel programs",
+        detail:
+          "Ran programs with internal and external dependencies through scaling phases, coordinating Engineering, Operations, and leadership.",
+      },
+      {
+        lead: "Predictability",
+        detail:
+          "Clarified end-to-end workflows and set prioritization cadences between technical teams and business stakeholders.",
+      },
+    ],
+  },
+  {
+    title: "Business Analyst, Financial Services & Leasing",
+    period: "2021 – 2022",
+    highlights: [
+      {
+        lead: "Operating scale",
+        detail:
+          "Helped move leasing operations from limited structure toward a data-driven organization, automating manual processes with Operations, Program Management, and Engineering.",
+      },
+    ],
+  },
+] as const;
+
 export const experienceContent = {
   company: "Tesla, Inc.",
   division: "Financial Services",
-  roles: [
-    {
-      title: "Program Manager – Financial Services Platforms",
-      period: "2023 – Present",
-      highlights: [
-        "Streamlined Accounts Receivable processes and captive customer portfolio operations at scale.",
-        "Built centralized reporting, compliance workflows, and customer-facing payment features.",
-        "Led collections work management platform replacing spreadsheets with systemized execution.",
-        "Partnered with data science on behavioral analytics driving measurable AR reduction.",
-      ],
-    },
-    {
-      title: "Associate Program Manager",
-      period: "2022 – 2023",
-      highlights: [
-        "Managed cross-functional leasing and collections initiatives with full dependency tracking.",
-        "Translated regulatory and analytical requirements into structured engineering plans.",
-      ],
-    },
-    {
-      title: "Business Analyst",
-      period: "2021 – 2022",
-      highlights: [
-        "Scaled leasing/collections from minimal structure into a data-driven organization.",
-        "Identified workflow gaps and partnered with engineering on automation.",
-      ],
-    },
-  ],
+  roles: teslaRoles,
 } as const;
 
 export const projectsContent = [
@@ -174,8 +213,9 @@ export const techStack = [
 ] as const;
 
 export const contactContent = {
-  education: "B.S. Computer Science & Engineering — UC Merced",
-  certifications: "Google PM & LSU Project Management Certified",
+  education: "B.S. Computer Science & Engineering — UC Merced, 2017–2021",
+  certifications:
+    "Google Project Management Professional Certificate · LSU Project Management Certificate, Estimation & Cost Benefit Analysis",
   offScreen:
     "Off-Screen: Value-targeted crypto strategy, dialing in home espresso, multi-day trekking (Yosemite/Lassen), & NFL.",
 } as const;

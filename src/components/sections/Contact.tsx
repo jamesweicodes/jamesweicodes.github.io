@@ -41,8 +41,8 @@ export default function Contact() {
                 Let&apos;s build something durable.
               </h2>
               <p className="mt-4 text-foreground-muted">
-                Open to program management, AI integration, and full-stack
-                collaboration — {siteConfig.location}.
+                Open to product manager roles in platform, fintech, and AI —{" "}
+                {siteConfig.location}.
               </p>
               <div className="mt-6 space-y-1 text-sm text-foreground-subtle">
                 <p>{contactContent.education}</p>

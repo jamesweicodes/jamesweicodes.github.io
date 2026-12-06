@@ -20,15 +20,15 @@ function teslaResponse(): string {
     ),
     formatBlock(
       "Problem",
-      "Manual AR workflows, spreadsheet-driven collections ops, and fragmented reporting at enterprise scale."
+      "Fragmented manual coordination across accounts receivable and collections in the US, the UK, and Germany."
     ),
     formatBlock(
       "Execution",
-      role.highlights.map((h) => `• ${h}`).join("\n")
+      role.highlights.map((h) => `• ${h.lead}. ${h.detail}`).join("\n")
     ),
     formatBlock(
       "Yield / Impact",
-      "Systemized collections platform, centralized compliance reporting, measurable AR reduction via behavioral analytics, and customer-facing payment features at scale."
+      "A centralized work-management platform, a repeatable launch system, and predictive-model work that contributed to improved accounts-receivable outcomes."
     ),
   ].join("\n\n");
 }
