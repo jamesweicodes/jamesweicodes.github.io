@@ -26,7 +26,6 @@ export const heroContent = {
 export const navLinks = [
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
-  { label: "Resume", href: "/resume" },
   { label: "Media", href: "#media" },
   { label: "Contact", href: "#contact" },
 ] as const;
@@ -101,68 +100,6 @@ export const experienceContent = {
   company: "Tesla, Inc.",
   division: "Financial Services",
   roles: teslaRoles,
-} as const;
-
-export const pmResume = {
-  name: "James Wei",
-  headline: "Technical Product & Program Leader",
-  focus: "Financial platforms · Data · Automation",
-  proof: "B.S. Computer Science & Engineering · Tesla Financial Services · US, UK, Germany",
-  location: siteConfig.location,
-  email: siteConfig.email,
-  phone: "(408) 802-2915",
-  linkedin: siteConfig.links.linkedin,
-  linkedinLabel: "linkedin.com/in/jamesweicodes",
-  site: "https://jameswei.me",
-  siteLabel: "jameswei.me",
-  summary:
-    "Technical product and program leader with a computer science degree. At Tesla Financial Services, leads platform, data, and automation from ambiguous receivables and compliance problems through launch — across Engineering, Product, Data Science, Finance, Legal, and Operations. Builds in Python, SQL, APIs, and LLM workflows.",
-  company: experienceContent.company,
-  roles: teslaRoles,
-  products: [
-    {
-      name: "VenueSpace",
-      detail:
-        "Hourly event-space marketplace: intent-driven discovery, request-to-book, owner approval, and messaging.",
-      href: "/venuespace/",
-    },
-    {
-      name: "AI Property Intelligence",
-      detail:
-        "Address to underwriting — valuation, rent, risk, geography, and an investor report. Next.js, FastAPI, public data.",
-      href: "/property-intelligence/",
-    },
-    {
-      name: "Venture Studio",
-      detail: "Raw idea to a validation brief, MVP scope, and launch plan.",
-      href: "/venture-studio/",
-    },
-    {
-      name: "Script Generator",
-      detail: "Gemini and n8n workflow that turns a listing into copy and social posts.",
-      href: "/lab/script-generator/",
-    },
-  ],
-  skills: [
-    {
-      label: "Product",
-      items:
-        "Roadmap execution, launch readiness, requirements translation, prioritization, dependency & risk, executive communication",
-    },
-    {
-      label: "Domain",
-      items:
-        "Financial platforms, accounts receivable, collections, leasing, compliance, US / UK / Germany",
-    },
-    {
-      label: "Technical",
-      items:
-        "Python, SQL, API integration, system architecture, Next.js, FastAPI, Gemini API, n8n, executive dashboards, Asana",
-    },
-  ],
-  education: "University of California, Merced — B.S. Computer Science & Engineering, 2017–2021",
-  certifications:
-    "Google Project Management Professional Certificate · LSU Project Management Certificate, Estimation & Cost Benefit Analysis",
 } as const;
 
 export const projectsContent = [
